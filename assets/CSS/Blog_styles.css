@@ -1,0 +1,246 @@
+/* El fondo del header lo saqué investigando en esta página web
+https://prismic-io.translate.goog/blog/css-background-effects?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=tc&_x_tr_hist=true
+*/
+
+/*Investigue en una IA de como insertar una tipografia de fuera y la tuve que descargar
+importar a la carpeta del trabajo y declarando con @font-face dandole un nombre, en donde esta guardado y configurar el estilo, grosor etc */
+@font-face {
+    font-family: 'Minecraft';
+    src: url('../Minecraft.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #2D2D2D;
+    color: #f0f0f0;
+    font-family: 'Minecraft', monospace;
+    margin: 0;
+    line-height: 1.6;
+}
+
+
+
+header {
+    color: #ffffff;
+    font-size: 20px;
+    background: linear-gradient(132deg, #3cff00, #208d20, #4ec9a4, #8dc446, #19a82c, #3ad813);
+    font-family: cursive;
+    padding: 30px 15px;
+    animation: BackgroundGradient 15s ease infinite;
+    background-size: 400% 400%;
+    border-bottom: 5px solid #1a1a1a;
+}
+
+@keyframes BackgroundGradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+
+
+header {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+#title {
+    margin-bottom: 0;
+    font-size: 50px;
+    text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.25);
+}
+
+nav {
+    background: #0d0d0d;
+    display: block;
+    border-bottom: 3px solid #3cff00;
+}
+
+#ul {
+    padding: 15px;
+}
+
+.a-custom {
+    color: #ffffff !important;
+    font-size: 20px;
+    padding: 25px;
+    
+}
+
+.contenedor-principal {
+    display: grid;
+    grid-template-columns: 1fr 280px;
+    gap: 1.5rem;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+    align-items: start;
+}
+
+main section {
+    background: #3a3a3a;
+    border: 3px solid #1a1a1a;
+    box-shadow: 5px 5px 0 #111;
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+main section h2 {
+    color: #3cff00;
+    margin-bottom: 50px;
+}
+
+
+
+main h3 {
+    color: #8dc446;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+
+article {
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #2a2a2a;
+    border: 2px solid #111;
+    border-radius: 6px;
+    padding: 12px;
+    margin-bottom: 20px;
+    gap: 0.75rem;
+    text-align: center;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+
+
+article p {
+    color: #d6d6d6;
+    margin-bottom: 0;
+}
+
+#herramientas img {
+    border: 2px solid #555;
+    border-radius: 4px;
+    margin: 25px;
+}
+
+
+
+.comunidad form {
+    max-width: 480px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.comunidad label {
+    color: #8dc446;
+    font-weight: 700;
+    margin-bottom: 15px;
+    
+}
+
+
+.comunidad textarea {
+    background: #1a1a1a;
+    border: 2px solid #555;
+    border-radius: 4px;
+    color: #f0f0f0;
+    font-family: 'Minecraft', monospace;
+    
+}
+
+.comunidad button {
+    background: #3cff00;
+    color: #1a1a1a;
+    
+   
+}
+
+
+aside {
+    background: #3a3a3a;
+    border: 3px solid #1a1a1a;
+    box-shadow: 5px 5px 0 #111;
+    border-radius: 6px;
+    padding: 25px;
+    position: sticky;
+    top: 1rem;
+}
+
+aside h2 {
+    color: #3cff00;
+    font-size: 20px;
+   
+    border-bottom: 2px solid #555;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+}
+
+aside p {
+    color: #d6d6d6;
+    font-size: 15px;
+}
+
+aside h3 {
+    color: #8dc446;
+    font-size: 20px;
+}
+
+hr {
+    border-color: #555;
+    margin: 0;
+}
+
+footer {
+    text-align: center;
+    background: #1a1a1a;
+    color: #aaaaaa;
+    padding: 20px;
+    font-size: 20px;
+}
+
+footer p {
+    margin: 0.2rem 0;
+}
+
+
+
+
+
+
+@media (max-width: 768px) {
+    .contenedor-principal {
+        grid-template-columns: 1fr;
+    }
+
+    aside {
+        position: static;
+    }
+
+    header h1#title {
+        font-size: 1.8rem;
+    }
+
+    article {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    article img {
+        margin: 0 auto;
+    }
+
+    #herramientas ol,
+    #herramientas ul {
+        text-align: left;
+    }
+}
